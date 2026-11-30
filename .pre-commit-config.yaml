@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -13,5 +13,5 @@ repos:
         args: [--ignore-missing-imports]
         files: ^webstatuspi/
         additional_dependencies:
-          - types-PyYAML>=6.0.12.20261113
+          - types-PyYAML>=6.0.12.20261122
           - types-requests>=2.33.0.20261030
