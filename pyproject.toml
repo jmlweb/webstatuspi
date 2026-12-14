@@ -37,10 +37,10 @@ dev = [
     "pytest>=9.2.0",
     "pytest-mock>=3.17.0",
     "coverage>=7.18.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "mypy>=2.4.1",
     "pre-commit>=4.7.0",
-    "types-PyYAML>=6.0.12.20261122",
+    "types-PyYAML>=6.0.12.20261206",
     "types-requests>=2.33.0.20261030",
 ]
 
